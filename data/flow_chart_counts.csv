@@ -1,0 +1,4 @@
+measure,value
+excluded_incomplete_records,7
+excluded_extraction_before_12_months,42
+excluded_followup_below_12_months,34

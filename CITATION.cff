@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Analysis code: long-term tooth survival after guided tissue regeneration"
+abstract: "Python and R code for the analyses of a retrospective cohort study of tooth survival after guided tissue regeneration. The study data are not included."
+authors:
+  - family-names: Kim
+    given-names: Yun-Jeong
+  - family-names: Kim
+    given-names: Seon-Jip
+  - family-names: Lee
+    given-names: Seungwon
+  - family-names: Chung
+    given-names: Jae-Eun
+  - family-names: Cho
+    given-names: Hyun-Jae
+  - family-names: Ku
+    given-names: Young
+license: MIT
