@@ -1,0 +1,17 @@
+# Result files are created by the scripts and are not kept in the repository.
+output/*
+!output/README.txt
+
+# Only the files listed here belong in data/. Never add study data to the repository.
+data/*
+!data/README.md
+!data/simulated_example.csv
+!data/flow_chart_counts.csv
+
+*.xlsx
+*.xls
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.DS_Store
